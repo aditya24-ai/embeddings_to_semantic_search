@@ -1,7 +1,5 @@
 import dotenv
 from sentence_transformers import SentenceTransformer,util
-from torch import embedding
-from torch import embedding
 dotenv.load_dotenv()
 model=SentenceTransformer("all-MiniLM-L6-v2")
 
